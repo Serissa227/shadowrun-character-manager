@@ -1,0 +1,47 @@
+# Rust
+target/
+**/target/
+node_modules/
+dist/
+**/dist/
+
+# Runtime databases and generated imports
+*.db
+*.db-shm
+*.db-wal
+game_data.db
+server.db
+
+# Local secrets and environment files
+*.pem
+.env
+.env.*
+
+# Bundled media and private reference material
+music/
+frontend/src-tauri/music/
+docs/sr5-core/
+docs/sr5-expansions/
+*.chm
+*.pdf
+
+**/*.rs.bk
+Cargo.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated data
+*.db
+game_data.db
+
+# Extracted docs
+docs/sr5-core/
+docs/sr5-expansions/

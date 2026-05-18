@@ -1,0 +1,9 @@
+pub mod attributes;
+pub mod character;
+pub mod contact;
+pub mod derived;
+pub mod gear;
+pub mod magic;
+pub mod metatype;
+pub mod quality;
+pub mod skill;
